@@ -1,0 +1,78 @@
+
+{
+  "app": {
+    "name": "Workforce Scheduler",
+    "description": "Henkilöstön ja päivittäisen toiminnan hallinta"
+  },
+  "common": {
+    "loading": "Ladataan...",
+    "logout": "Kirjaudu ulos",
+    "retry": "Yritä uudelleen",
+    "save": "Tallenna",
+    "cancel": "Peruuta"
+  },
+  "auth": {
+    "title": "Tervetuloa",
+    "description": "Kirjaudu sisään hallitaksesi työvuoroja",
+    "username": "Käyttäjätunnus",
+    "password": "Salasana",
+    "login": "Kirjaudu sisään",
+    "loggingIn": "Kirjaudutaan...",
+    "invalidCredentials": "Virheellinen käyttäjätunnus tai salasana",
+    "connectionError": "Yhteyttä palvelimeen ei voitu muodostaa",
+    "demoCredentials": "Demotunnukset"
+  },
+  "navigation": {
+    "schedule": "Työvuorot",
+    "weeklyOverview": "Viikkonäkymä"
+  },
+  "schedule": {
+    "currentWeek": "Kuluva viikko",
+    "demoWeekOnly": "Demossa on käytettävissä vain kuluva viikko",
+    "orders": "Tilaukset",
+    "assigned": "Osoitettu",
+    "unassigned": "Osoittamatta",
+    "workers": "Työntekijöitä",
+    "capacity": "Tarvittavat / käytettävissä olevat tunnit",
+    "needsAttention": "Vaatii huomiota",
+    "fullyAssigned": "Kaikki osoitettu",
+    "noOrders": "Ei tilauksia",
+    "today": "Tänään",
+    "loadError": "Työvuorojen lataaminen epäonnistui",
+    "demoWeek": "Demoviikko"
+    },
+  "daily": {
+    "back": "Viikkonäkymä",
+    "title": "Päivän työvuorot",
+    "noAreaOrders": "Ei tilauksia",
+    "localWorkers": "Alueen työntekijät",
+    "selectArea": "Valitse postinumeroalue",
+    "customerOrders": "Asiakastilaukset",
+    "workerSchedule": "Työntekijöiden työvuorot",
+    "noOrders": "Ei tilauksia tällä alueella",
+    "noWorkers": "Ei vapaita työntekijöitä",
+    "timetable": "Aikataulu",
+    "loadError": "Päivän työvuorojen lataaminen epäonnistui",
+    "local": "Samalla alueella",
+    "nearby": "Lähialueella",
+    "distant": "Kauempana",
+    "busy": "Varattu",
+    "absent": "Poissa",
+    "free": "Vapaa",
+    "assign": "Osoita",
+    "visits": "Aiemmat käynnit",
+    "unavailable": "Ei käytettävissä",
+    "selectOrder": "Valitse tilaus nähdäksesi vapaat työntekijät",
+    "discard": "Hylkää muutokset",
+    "saveSchedule": "Tallenna työvuorot",
+    "unsavedChanges": "Tallentamattomia muutoksia",
+    "saving": "Tallennetaan...",
+    "saveError": "Työvuorojen tallentaminen epäonnistui. Muutoksiasi ei ole menetetty.",
+    "unassign": "Poista osoitus",
+    "unsavedTitle": "Tallentamattomia muutoksia",
+    "unsavedWarning": "Sinulla on tallentamattomia muutoksia. Sivulta poistuminen hylkää muutokset.",
+    "discardAndLeave": "Hylkää ja poistu",
+    "continueEditing": "Jatka muokkaamista",
+    "saveInProgress": "Tallennus on kesken. Odota hetki."
+    }
+}

@@ -1,0 +1,79 @@
+
+{
+  "app": {
+    "name": "Workforce Scheduler",
+    "description": "Workforce and daily operations management"
+  },
+  "common": {
+    "loading": "Loading...",
+    "logout": "Log out",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "auth": {
+    "title": "Welcome back",
+    "description": "Sign in to manage your workforce",
+    "username": "Username",
+    "password": "Password",
+    "login": "Sign in",
+    "loggingIn": "Signing in...",
+    "invalidCredentials": "Invalid username or password",
+    "connectionError": "Unable to connect to the server",
+    "demoCredentials": "Demo credentials"
+  },
+  "navigation": {
+    "schedule": "Schedule",
+    "weeklyOverview": "Weekly overview"
+  },
+  "schedule": {
+    "currentWeek": "Current week",
+    "demoWeekOnly": "Only the current week is available in this demo",
+    "orders": "Orders",
+    "assigned": "Assigned",
+    "unassigned": "Unassigned",
+    "workers": "Available workers",
+    "capacity": "Requested / available hours",
+    "needsAttention": "Needs attention",
+    "fullyAssigned": "Fully assigned",
+    "noOrders": "No orders",
+    "today": "Today",
+    "loadError": "Unable to load the schedule",
+    "demoWeek": "Demo week"
+    },
+  "daily": {
+    "back": "Weekly overview",
+    "title": "Daily schedule",
+    "noAreaOrders": "No orders",
+    "localWorkers": "Local workers",
+    "selectArea": "Select postal area",
+    "customerOrders": "Customer orders",
+    "workerSchedule": "Worker schedule",
+    "noOrders": "No orders in this area",
+    "noWorkers": "No workers available",
+    "timetable": "Timetable",
+    "loadError": "Unable to load daily schedule",
+    "local": "Local",
+    "nearby": "Nearby",
+    "distant": "Distant",
+    "busy": "Busy",
+    "absent": "Absent",
+    "free": "Free",
+    "assign": "Assign",
+    "visits": "Previous visits",
+    "unavailable": "Unavailable",
+    "selectOrder": "Select an order to find available workers",
+    "discard": "Discard changes",
+    "saveSchedule": "Save schedule",
+    "unsavedChanges": "Unsaved changes",
+    "saving": "Saving...",
+    "saveError": "Unable to save the schedule. Your changes have been preserved.",
+    "unassign": "Unassign",
+    "unsavedTitle": "Unsaved changes",
+    "unsavedWarning": "You have unsaved changes. Leaving this page will discard them.",
+    "discardAndLeave": "Discard and leave",
+    "continueEditing": "Continue editing",
+    "saveInProgress": "Saving is in progress. Please wait."
+  }
+}
+
